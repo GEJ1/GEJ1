@@ -1,49 +1,33 @@
+<h2 align="center">Hi, I'm Gustavo 👋</h2>
+
+I'm a neuroscientist with a Ph.D. in Computer Science from the University of Buenos Aires. At the [Applied Artificial Intelligence Lab (LIAA)](https://liaa.dc.uba.ar/), UBA-CONICET, I build **open tools for digital cognitive assessment**: mouse and eye movements recorded in the browser and analyzed with machine learning to detect early signs of cognitive impairment. I also lead technology projects for large-scale educational assessment.
+
+I'm interested in data science, machine learning, eye tracking, online behavioral experiments and education.
+
+### 🛠️ Open tools
+
+* **[DataPruebas](https://datapruebas.org/)**: co-creator. Platform for remote data collection with eye, mouse and audio capture.
+* **[pyxations](https://github.com/NeuroLIAA/pyxations)**: co-creator and maintainer. Python library for organizing, parsing and analyzing eye-movement data ([JOSS, 2026](https://doi.org/10.21105/joss.10899)).
+* **[tmt-analysis](https://github.com/NeuroLIAA/tmt-analysis)**: machine learning pipeline for the digital Trail Making Test ([Scientific Reports, 2026](https://doi.org/10.1038/s41598-026-62955-9)).
+* **[jsPsych_online_TMT](https://github.com/GEJ1/jsPsych_online_TMT)**: browser version of the Trail Making Test in jsPsych.
+
+<h2 align="center">Connect with me (gjuantorena at gmail dot com)</h2>
+
 <p align="center">
-
- 
-⚡ **I'm Gustavo a Neuroscientist and Computer Science PhD from the [Laboratory of Applied Artificial Intelligence](http://liaa.dc.uba.ar/), working on Computational Psychiatry: high precision hand and eye movements characterization during neuropsychological tests resolution.**
-
-
- :earth_americas: **I am also really interested in Data Science, Machine Learning, Eye Tracking, education and Neuro/Psych online experiments.**
-
-
-🛠️ **Co-creator and Lead Maintainer of the [pyxations](https://github.com/NeuroLIAA/pyxations) library**
-
-</p>
- <h2 align="center">Connect with me (gjuantorena at gmail dot com) <h2>
- 
-<p align="center">
-
-<a href="https://www.linkedin.com/in/gustavo-juantorena-1674b2a4/" target="_blank">
-  <img align="center" alt="GEJ1's Linkdein" width="80px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />
+<a href="https://www.linkedin.com/in/gustavo-juantorena/" target="_blank">
+  <img align="center" alt="GEJ1's LinkedIn" width="80px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />
 </a>
 <a href="https://twitter.com/GJuantorena" target="_blank">
-  <img align="center" alt="GEJ1's twitter" width="80px" src="https://img.icons8.com/carbon-copy/200/000000/twitter--v2.png"/>
-</a> 
+  <img align="center" alt="GEJ1's Twitter" width="80px" src="https://img.icons8.com/carbon-copy/200/000000/twitter--v2.png"/>
+</a>
 <a href="https://medium.com/@gjuantorena" target="_blank">
-  <img align="center" alt="GEJ1's medium" width="80px" src="https://cdn.jsdelivr.net/npm/simple-icons@3.12.1/icons/medium.svg" />
-<!--
+  <img align="center" alt="GEJ1's Medium" width="80px" src="https://cdn.jsdelivr.net/npm/simple-icons@3.12.1/icons/medium.svg" />
 </a>
 </p>
-<br>
-<h3 align="center">
-Soy muy activo compartiendo contenido sobre <b>Ciencia de datos</b> y <b>Machine Learning</b> en Linkedin.
-Si te interesan estos temas <a href="https://linkedin.com/comm/mynetwork/discovery-see-all?usecase=PEOPLE_FOLLOWS&followMember=gustavo-juantorena" target="_blank">te invito a seguirme :slightly_smiling_face:</a> 
-<br>
-<br>
-<a href="https://linkedin.com/comm/mynetwork/discovery-see-all?usecase=PEOPLE_FOLLOWS&followMember=gustavo-juantorena" target="_blank">
- <img src="https://user-images.githubusercontent.com/8774034/184993356-fa97e71c-586f-46e5-a7e2-99e475b5fdbc.png">
-</a>
--->
-
-</h3>
-
-<br>
 
 <p align="center">
-  <img src="https://github-readme-stats-vercel-ochre.vercel.app/api?username=GEJ1&theme=dark&show_icons=true&include_all_commits=true" alt="Gustavo Juantorena GitHub stats"></img>
-
-</center>
+  <img src="https://github-readme-stats-vercel-ochre.vercel.app/api?username=GEJ1&theme=dark&show_icons=true&include_all_commits=true" alt="Gustavo Juantorena GitHub stats">
+</p>
 
 <h2> ✍️ Blog posts </h2>
 
@@ -188,25 +172,11 @@ Si te interesan estos temas <a href="https://linkedin.com/comm/mynetwork/discove
 </table>
 <h2> Scientific contributions </h2>
 
-* **[Machine learning based digital assessment of mild cognitive impairment using mouse trajectories during the trail making test (Nature Scientific Reports)](https://www.nature.com/articles/s41598-026-62955-9)**
-* **[Eye tracking as a diagnostic tool in Alzheimer's disease, mild cognitive impairment, and related dementias: a systematic review (Alzheimer's & Dementia)](https://alz-journals.onlinelibrary.wiley.com/doi/full/10.1002/dad2.70238))**
-* **[Unveiling Trail Making Test: visual and manual trajectories indexing multiple executive processes (Nature Scientific Reports)](https://www.nature.com/articles/s41598-022-16431-9)**
-* **[Web-based eye-tracking for remote cognitive assessments: The anti-saccade task as a case study (Biorxiv)](https://www.biorxiv.org/content/10.1101/2023.07.11.548447v1.abstract)**
-* **[Enhancing Cognitive Assessment: Integrating Hand and Eye Tracking in the Digital Trail-Making Test for Mild Cognitive Impairment (ETRA '24: Proceedings of the 2024 Symposium on Eye Tracking Research and Applications)](https://dl.acm.org/doi/10.1145/3649902.3655648)**
-
-
-
-<!--
-**GEJ1/GEJ1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* **[Machine learning based digital assessment of mild cognitive impairment using mouse trajectories during the trail making test (Scientific Reports, 2026)](https://doi.org/10.1038/s41598-026-62955-9)**
+* **[Pyxations: organizing, parsing, and analyzing eye-movement data using Python (Journal of Open Source Software, 2026)](https://doi.org/10.21105/joss.10899)**
+* **[Beyond completion time: predicting individual differences in executive functions using cursor trajectory features in an online Trail Making Test (preprint, 2026)](https://doi.org/10.64898/2026.08.04.742901)**
+* **[DataPruebas: An Online Platform for Data Collection (ASAID, JAIIO 2025)](https://sedici.unlp.edu.ar/handle/10915/190592)**
+* **[Eye tracking as a diagnostic tool in Alzheimer's disease, mild cognitive impairment, and related dementias: a systematic review (Alzheimer's & Dementia)](https://alz-journals.onlinelibrary.wiley.com/doi/full/10.1002/dad2.70238)**
+* **[Enhancing Cognitive Assessment: Integrating Hand and Eye Tracking in the Digital Trail-Making Test for Mild Cognitive Impairment (ETRA '24)](https://dl.acm.org/doi/10.1145/3649902.3655648)**
+* **[Web-based eye-tracking for remote cognitive assessments: The anti-saccade task as a case study (bioRxiv)](https://www.biorxiv.org/content/10.1101/2023.07.11.548447v1.abstract)**
+* **[Unveiling Trail Making Test: visual and manual trajectories indexing multiple executive processes (Scientific Reports, 2022)](https://www.nature.com/articles/s41598-022-16431-9)**
